@@ -1,0 +1,13 @@
+<mvc:View controllerName="com.muralikrishna.project3.project3.controller.view"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="nice">
+        <content>
+        <VBox >
+            <Text id="_IDGenText" text="Murali krishna" Level="h1"/>
+            <Title text="cse:l23cse194" level="H1" class="cse"/>
+            <Text text="I like play football" class="cse"/>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
